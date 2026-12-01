@@ -1,0 +1,30 @@
+body {
+  margin: 0;
+  background: #101820;
+  color: #e8f0e8;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  display: flex;
+  justify-content: center;
+}
+main {
+  text-align: center;
+  padding: 12px;
+}
+h1 {
+  margin: 6px 0 10px;
+  font-size: 26px;
+  letter-spacing: 1px;
+}
+canvas {
+  width: min(96vw, 960px);
+  height: auto;
+  border: 3px solid #2c4a2c;
+  border-radius: 10px;
+  box-shadow: 0 10px 34px rgba(0, 0, 0, 0.55);
+  background: #3f7a3a;
+}
+.controls {
+  font-size: 14px;
+  color: #b9cdb9;
+  margin: 10px 0 4px;
+}
