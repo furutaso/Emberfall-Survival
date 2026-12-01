@@ -1,5 +1,9 @@
 # Emberfall Survival
 
+[![make.fun · best-survival-game-20261130-2200](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200) [![rank](https://make.fun/badge/best-survival-game-20261130-2200/furutaso/Emberfall-Survival/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200) [![reward](https://make.fun/badge/best-survival-game-20261130-2200/furutaso/Emberfall-Survival/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+
+Entry for the make.fun bounty [Make the best survival game](https://make.fun/bounty/best-survival-game-20261130-2200).
+
 A small, original 2D survival game that runs offline in a desktop browser
 from static files. No network requests, no dependencies, no build tools
 beyond Node.js to regenerate the static files.
